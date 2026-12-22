@@ -28,6 +28,20 @@
 
 ## 快速开始
 
+### 方式一：npm 安装（推荐）
+
+```bash
+npm install -g mcp-feishu-notion-sync
+```
+
+安装后用 `npx` 直接启动：
+
+```bash
+npx mcp-feishu-notion-sync doctor   # 验证配置与连通性
+```
+
+### 方式二：源码运行（零依赖）
+
 **零依赖**：不需要 `npm install`，解压即用（要求 Node.js >= 18）。
 
 ```bash

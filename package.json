@@ -7,6 +7,20 @@
   "bin": {
     "mcp-feishu-notion-sync": "src/index.js"
   },
+  "files": [
+    "src",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/1576025821/mcp-feishu-notion-sync.git"
+  },
+  "homepage": "https://github.com/1576025821/mcp-feishu-notion-sync#readme",
+  "bugs": {
+    "url": "https://github.com/1576025821/mcp-feishu-notion-sync/issues"
+  },
   "scripts": {
     "start": "node src/index.js",
     "doctor": "node src/cli.js doctor",
