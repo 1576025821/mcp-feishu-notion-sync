@@ -107,9 +107,11 @@ mcp-feishu-notion-sync/
 ├─ test/
 │  └─ handshake.test.js  # MCP protocol end-to-end self-test
 ├─ docs/
-│  ├─ demo.gif           # Terminal demo
-│  ├─ 配置说明.md          # Setup guide (Chinese)
-│  └─ 飞书应用权限清单.md    # Feishu app permission list (Chinese)
+│  ├─ demo.gif              # Terminal demo
+│  ├─ setup.md              # Setup guide (English) — 中文版见 配置说明.md
+│  ├─ feishu-permissions.md # Feishu app permission list (English) — 中文版见同名文件
+│  ├─ 配置说明.md            # 配置指南（中文）
+│  └─ 飞书应用权限清单.md      # 飞书权限清单（中文）
 ├─ Dockerfile
 ├─ docker-compose.yml
 ├─ .env.example

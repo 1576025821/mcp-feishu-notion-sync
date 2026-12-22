@@ -107,6 +107,8 @@ mcp-feishu-notion-sync/
 │  └─ handshake.test.js  # MCP 协议端到端自测
 ├─ docs/
 │  ├─ demo.gif           # 终端演示动图
+│  ├─ setup.md           # 配置指南（英文版）
+│  ├─ feishu-permissions.md # 权限清单（英文版）
 │  ├─ 配置说明.md
 │  └─ 飞书应用权限清单.md
 ├─ Dockerfile
