@@ -1,0 +1,61 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.1576025821/mcp-feishu-notion-sync",
+  "title": "Feishu Notion Sync",
+  "description": "Feishu × Notion two-way sync MCP server: bitable/docs to Notion databases for Claude & agents.",
+  "description_full": "飞书 × Notion 双向同步 MCP Server：把飞书多维表格/文档与 Notion 数据库/页面打通，供 Claude、Codex 及自研 Agent 通过 MCP 直接读写。支持 9 个工具：飞书文档/多维表格读写、Notion 数据库查询/页面增改、一键同步与状态诊断。",
+  "homepage": "https://github.com/1576025821/mcp-feishu-notion-sync",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "1576025821"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/1576025821/mcp-feishu-notion-sync",
+    "source": "github"
+  },
+  "version": "1.0.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "mcp-feishu-notion-sync",
+      "version": "1.0.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "FEISHU_APP_ID",
+          "description": "Feishu/Lark app ID from open.feishu.cn",
+          "isRequired": true,
+          "format": "string",
+          "isSecret": false
+        },
+        {
+          "name": "FEISHU_APP_SECRET",
+          "description": "Feishu/Lark app secret",
+          "isRequired": true,
+          "format": "string",
+          "isSecret": true
+        },
+        {
+          "name": "NOTION_TOKEN",
+          "description": "Notion integration token (ntn_...)",
+          "isRequired": true,
+          "format": "string",
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "keywords": [
+    "feishu",
+    "lark",
+    "notion",
+    "sync",
+    "bitable",
+    "model-context-protocol",
+    "mcp"
+  ]
+}
