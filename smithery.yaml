@@ -1,0 +1,4 @@
+# Smithery configuration file: https://smithery.ai
+# Tells Smithery how to start this MCP server
+
+start: node src/index.js
