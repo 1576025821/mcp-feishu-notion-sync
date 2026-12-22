@@ -31,6 +31,11 @@ jobs:
           node-version: "lts/*"
           registry-url: "https://registry.npmjs.org/"
 
+      # npm >= 11.5 才支持 Trusted Publishing (OIDC)
+      - name: Upgrade npm
+        if: steps.ver.outputs.should_publish == 'true'
+        run: npm install -g npm@latest
+
       - name: Check if version is new
         id: ver
         run: |
@@ -66,11 +71,10 @@ jobs:
           console.log('server.json version ->', pkg.version)
           JS
 
+      # Trusted Publishing: 用 GitHub OIDC 短期凭据发布，无需 NPM_TOKEN、无需 OTP
       - name: Publish to npm
         if: steps.ver.outputs.should_publish == 'true'
         run: npm publish --access public
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 
       # ---------- MCP Registry 发布 ----------
 
